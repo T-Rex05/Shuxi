@@ -1,0 +1,22 @@
+# requirements.txt（建议直接保存为 requirements.txt 使用）
+#
+# 说明：
+# - 这里把关键依赖“锁版本区间”，避免因为上游升级导致示例无法运行
+# - 如果你使用不同版本的 LangChain/LangGraph，请以你本地可跑版本为准
+# - dashscope 负责调用通义千问 API
+
+streamlit>=1.32.0
+pandas==2.2.3
+
+# LangChain 依赖（版本锁定，避免"在我电脑上能跑"）
+langchain-classic==1.0.0
+langchain-core>=1,<2
+langchain-community>=0.3,<0.4
+langchain-text-splitters>=1,<2
+langsmith>=0.1.17,<1
+
+# 通义千问（DashScope）SDK
+dashscope
+
+# 可选：从 .env 加载环境变量
+python-dotenv>=1.0.0
